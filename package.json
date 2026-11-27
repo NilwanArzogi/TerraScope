@@ -1,0 +1,15 @@
+{
+  "name": "terrascope",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Web GIS for urban growth and land-cover change analysis",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:reset": "docker compose down -v && docker compose up -d"
+  }
+}
